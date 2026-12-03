@@ -1,6 +1,78 @@
 [
   {
     "source": "동래구",
+    "title": "2027년 물가모니터(기간제근로자) ...",
+    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45857&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
+    "posted_date": "2026-12-04",
+    "period_start": null,
+    "period_end": null,
+    "target": "일자리경제과",
+    "summary": "동래구 공고 제2026-1461호",
+    "external_id": "45857",
+    "is_new": true
+  },
+  {
+    "source": "동래구",
+    "title": "사직2동 통장(15, 21, 23, 24통) 공개모집 결과 공고",
+    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45859&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
+    "posted_date": "2026-12-04",
+    "period_start": null,
+    "period_end": null,
+    "target": "사직2동",
+    "summary": "동래구 사직2동 공고 제2026-14호",
+    "external_id": "45859",
+    "is_new": true
+  },
+  {
+    "source": "동래구",
+    "title": "골목형상점가 정정 고시 (명장중앙 골목형상점가)",
+    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45858&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
+    "posted_date": "2026-12-03",
+    "period_start": null,
+    "period_end": null,
+    "target": "일자리경제과",
+    "summary": "동래구 고시 제2026-160호",
+    "external_id": "45858",
+    "is_new": true
+  },
+  {
+    "source": "동래구",
+    "title": "골목형상점가 지정(사직석사로, 안락2동 상생, 온천시장)",
+    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45856&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
+    "posted_date": "2026-12-03",
+    "period_start": null,
+    "period_end": null,
+    "target": "일자리경제과",
+    "summary": "동래구 고시 제2026-159호",
+    "external_id": "45856",
+    "is_new": true
+  },
+  {
+    "source": "동래구",
+    "title": "2027년 ICT융합 방문건강관리사업 기간제근로자 채용 공고",
+    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45854&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
+    "posted_date": "2026-12-03",
+    "period_start": null,
+    "period_end": null,
+    "target": "건강증진과",
+    "summary": "동래구 보건소 건강증진과 공고 제2026-31호",
+    "external_id": "45854",
+    "is_new": true
+  },
+  {
+    "source": "동래구",
+    "title": "2026년 주민등록 사실조사 결과 무단전출자에 대한 최고공고",
+    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45855&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
+    "posted_date": "2026-12-03",
+    "period_start": null,
+    "period_end": null,
+    "target": "복산동",
+    "summary": "동래구 복산동 공고 제2026-21호",
+    "external_id": "45855",
+    "is_new": true
+  },
+  {
+    "source": "동래구",
     "title": "부산광역시동래구 도로구간 폐지 고시",
     "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45816&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
     "posted_date": "2026-12-02",
@@ -9,7 +81,7 @@
     "target": "토지정보과",
     "summary": "동래구 고시 제2026-158호",
     "external_id": "45816",
-    "is_new": true
+    "is_new": false
   },
   {
     "source": "동래구",
@@ -21,7 +93,7 @@
     "target": "교통과",
     "summary": "동래구 공고 제2026-1454호",
     "external_id": "45845",
-    "is_new": true
+    "is_new": false
   },
   {
     "source": "동래구",
@@ -33,7 +105,7 @@
     "target": "교통과",
     "summary": "동래구 공고 제2026-1453호",
     "external_id": "45844",
-    "is_new": true
+    "is_new": false
   },
   {
     "source": "동래구",
@@ -45,7 +117,7 @@
     "target": "일자리경제과",
     "summary": "동래구 공고 제2026-1447호",
     "external_id": "45833",
-    "is_new": true
+    "is_new": false
   },
   {
     "source": "동래구",
@@ -57,7 +129,7 @@
     "target": "일자리경제과",
     "summary": "동래구 공고 제2026-1446호",
     "external_id": "45832",
-    "is_new": true
+    "is_new": false
   },
   {
     "source": "동래구",
@@ -69,7 +141,7 @@
     "target": "일자리경제과",
     "summary": "동래구 공고 제2026-1445호",
     "external_id": "45831",
-    "is_new": true
+    "is_new": false
   },
   {
     "source": "동래구",
@@ -81,7 +153,7 @@
     "target": "복지정책과",
     "summary": "동래구 공고 제2026-1444호",
     "external_id": "45830",
-    "is_new": true
+    "is_new": false
   },
   {
     "source": "동래구",
@@ -93,7 +165,7 @@
     "target": "교통과",
     "summary": "동래구 공고 제2026-1427호",
     "external_id": "45802",
-    "is_new": true
+    "is_new": false
   },
   {
     "source": "동래구",
@@ -105,7 +177,7 @@
     "target": "건설과",
     "summary": "동래구 공고 제2026-1417호",
     "external_id": "45782",
-    "is_new": true
+    "is_new": false
   },
   {
     "source": "동래구",
@@ -117,7 +189,7 @@
     "target": "건설과",
     "summary": "동래구 공고 제2026-1413호",
     "external_id": "45778",
-    "is_new": true
+    "is_new": false
   },
   {
     "source": "동래구",
@@ -129,7 +201,7 @@
     "target": "수민동",
     "summary": "동래구 수민동 공고 제2026-38호",
     "external_id": "45843",
-    "is_new": true
+    "is_new": false
   },
   {
     "source": "동래구",
@@ -141,7 +213,7 @@
     "target": "건강증진과",
     "summary": "동래구 보건소 건강증진과 공고 제2026-30호",
     "external_id": "45841",
-    "is_new": true
+    "is_new": false
   },
   {
     "source": "동래구",
@@ -153,7 +225,7 @@
     "target": "건강증진과",
     "summary": "동래구 보건소 건강증진과 공고 제2026-29호",
     "external_id": "45822",
-    "is_new": true
+    "is_new": false
   },
   {
     "source": "동래구",
@@ -165,78 +237,6 @@
     "target": "보건행정과",
     "summary": "동래구 보건소 보건행정과 공고 제2026-27호",
     "external_id": "45840",
-    "is_new": true
-  },
-  {
-    "source": "동래구",
-    "title": "2026년 4분기 주정차위반과태료 예...",
-    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45835&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
-    "posted_date": "2026-12-01",
-    "period_start": null,
-    "period_end": null,
-    "target": "교통과",
-    "summary": "동래구 공고 제2026-1448호",
-    "external_id": "45835",
-    "is_new": false
-  },
-  {
-    "source": "동래구",
-    "title": "2027년 녹지관리 기간제근로자 채용 최종 합격자 공고",
-    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45828&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
-    "posted_date": "2026-12-01",
-    "period_start": null,
-    "period_end": null,
-    "target": "녹지공원과",
-    "summary": "동래구 공고 제2026-1442호",
-    "external_id": "45828",
-    "is_new": false
-  },
-  {
-    "source": "동래구",
-    "title": "환경친화적 자동차 충전방해행위 자동단...",
-    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45826&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
-    "posted_date": "2026-12-01",
-    "period_start": null,
-    "period_end": null,
-    "target": "환경위생과",
-    "summary": "동래구 공고 제2026-1441호",
-    "external_id": "45826",
-    "is_new": false
-  },
-  {
-    "source": "동래구",
-    "title": "2027년 표준지공시지가 관련 개인정보 제3자 제공사항 공고",
-    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45825&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
-    "posted_date": "2026-12-01",
-    "period_start": null,
-    "period_end": null,
-    "target": "토지정보과",
-    "summary": "동래구 공고 제2026-1440호",
-    "external_id": "45825",
-    "is_new": false
-  },
-  {
-    "source": "동래구",
-    "title": "기간제근로자(개별주택가격조사 보조요원) 채용 공고",
-    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45821&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
-    "posted_date": "2026-12-01",
-    "period_start": null,
-    "period_end": null,
-    "target": "세무2과",
-    "summary": "동래구 공고 제2026-1438호",
-    "external_id": "45821",
-    "is_new": false
-  },
-  {
-    "source": "동래구",
-    "title": "제46회 이주홍아동문학상 수상자 공고",
-    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45815&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
-    "posted_date": "2026-12-01",
-    "period_start": null,
-    "period_end": null,
-    "target": "문화관광과",
-    "summary": "동래구 공고 제2026-1434호",
-    "external_id": "45815",
     "is_new": false
   }
 ]
