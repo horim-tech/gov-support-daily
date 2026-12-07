@@ -1,6 +1,30 @@
 [
   {
     "source": "동래구",
+    "title": "2027년 국가결핵관리사업 기간제근로자 1차 채용 공고",
+    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45885&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
+    "posted_date": "2026-12-07",
+    "period_start": null,
+    "period_end": null,
+    "target": "보건행정과",
+    "summary": "동래구 공고 제2026-1483호",
+    "external_id": "45885",
+    "is_new": true
+  },
+  {
+    "source": "동래구",
+    "title": "부산광역시동래구 일반임기제공무원(안전관리자)채용 계획 공고",
+    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45875&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
+    "posted_date": "2026-12-07",
+    "period_start": null,
+    "period_end": null,
+    "target": "총무과",
+    "summary": "동래구 공고 제2026-1473호",
+    "external_id": "45875",
+    "is_new": true
+  },
+  {
+    "source": "동래구",
     "title": "무단방치 (이륜)자동차 자진처리안내 공시송달 공고 (5대)",
     "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45874&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
     "posted_date": "2026-12-04",
@@ -213,30 +237,6 @@
     "target": "복지정책과",
     "summary": "동래구 공고 제2026-1444호",
     "external_id": "45830",
-    "is_new": false
-  },
-  {
-    "source": "동래구",
-    "title": "동래구 점심시간 불법 주정차 단속 유예시간 확대 운영 행정예고",
-    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45802&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
-    "posted_date": "2026-12-02",
-    "period_start": null,
-    "period_end": null,
-    "target": "교통과",
-    "summary": "동래구 공고 제2026-1427호",
-    "external_id": "45802",
-    "is_new": false
-  },
-  {
-    "source": "동래구",
-    "title": "도시계획시설(도로:소로2-1호선)사업...",
-    "url": "https://eminwon.dongnae.go.kr/emwp/gov/mogaha/ntis/web/ofr/action/OfrAction.do?Key=B_Subject&method=selectOfrNotAncmt&methodnm=selectOfrNotAncmtRegst&not_ancmt_mgt_no=45782&not_ancmt_se_code=01,04,05&context=NTIS&homepage_pbs_yn=Y&countYn=Y&subCheck=Y&ofr_pageSize=10",
-    "posted_date": "2026-12-02",
-    "period_start": null,
-    "period_end": null,
-    "target": "건설과",
-    "summary": "동래구 공고 제2026-1417호",
-    "external_id": "45782",
     "is_new": false
   }
 ]
